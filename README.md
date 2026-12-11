@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4807](https://img.shields.io/badge/unsolved--science-PR_%234807-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4807)
 [![Verify Lean 4](https://github.com/sntntHb/rectangular-catalan-n3-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/rectangular-catalan-n3-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076095.svg)](https://doi.org/10.5281/zenodo.25076095)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles resolution of **three still-open conjectures** from François Bergeron, *Open Questions for Operators Related to Rectangular Catalan Combinatorics* (`arXiv:1603.04476`, *Journal of Combinatorics* 8(4), 2017, pp. 673–703; `FORM-21767`) for the entire infinite rectangular family $n = 3$, all $m \geq 1$ (including all non-coprime $m = 3k$ and both $e_{m,3}$ and $(-qt)^{1-\gcd(m,3)} h_{m,3}$).
 
