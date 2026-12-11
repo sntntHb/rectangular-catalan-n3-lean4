@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Rectangular Catalan Operator Conjectures (Questions 3, 4, and 9 for $n = 3$) in Lean 4 (arXiv:1603.04476)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/rectangular-catalan-n3-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

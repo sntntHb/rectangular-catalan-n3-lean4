@@ -1,0 +1,23 @@
+{
+  "title": "Rectangular Catalan Operator Conjectures (Questions 3, 4, and 9 for $n = 3$) in Lean 4 (arXiv:1603.04476)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles resolution of three still-open conjectures from François Bergeron, Open Questions for Operators Related to Rectangular Catalan Combinatorics (arXiv:1603.04476, Journal of Combinatorics 8(4), 2017, pp. 673–703; FORM-21767) for the entire infinite rectangular family $n = 3$, all $m \\geq 1$ (including all non-coprime $m = 3k$ and both $e_{m,3}$ and $(-qt)^{1-\\gcd(m,3)} h_{m,3}$).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1603.04476",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
